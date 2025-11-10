@@ -1,0 +1,32 @@
+[
+  {
+    "filename": "mathspractice.pdf",
+    "chunk_count": 40,
+    "quality_score": 100,
+    "issues": [],
+    "avg_chunk_size": 424.65
+  },
+  {
+    "filename": "noughat reacsearch.pdf",
+    "chunk_count": 32,
+    "quality_score": 95,
+    "issues": [
+      "Chunk too small: noughat_reacsearch_chunk_012_1b40f86e"
+    ],
+    "avg_chunk_size": 530.625
+  },
+  {
+    "filename": "RenderCV_EngineeringResumes_Theme (1).pdf",
+    "chunk_count": 5,
+    "quality_score": 100,
+    "issues": [],
+    "avg_chunk_size": 838.8
+  },
+  {
+    "filename": "sample-invoice.pdf",
+    "chunk_count": 7,
+    "quality_score": 100,
+    "issues": [],
+    "avg_chunk_size": 510.42857142857144
+  }
+]

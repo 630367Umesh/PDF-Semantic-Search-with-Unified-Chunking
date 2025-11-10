@@ -1,0 +1,7 @@
+pymilvus
+PyMuPDF
+sentence-transformers
+streamlit
+streamlit-option-menu
+plotly
+numpy
